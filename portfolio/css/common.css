@@ -1,0 +1,169 @@
+
+/* 全体 */
+body {
+    font-family: "Kiwi Maru", serif;
+}
+
+.kiwi-maru-regular {
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ヘッダー */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    background: #4B3C39;
+    z-index: 1000;
+}
+
+header {
+    padding: 0;
+    margin-bottom: 20px;
+    padding-top: 100px;
+}
+
+.header_menu li {
+    margin-left: 40px;
+    list-style: none;
+}
+
+/* メニュー文字 */
+.header_menu a {
+    text-decoration: none;
+    color: #EDEDED;
+    padding: 0 20px 0 0;
+    margin-bottom: 50px;
+}
+
+.header_menu li a {
+    transition: .3s;
+}
+
+/* メニューにカーソルを当てると色変更 */
+.header_menu li a:hover {
+    color: #5463e9;
+    transition: .3s;
+}
+
+/* ロゴ */
+.rogo {
+    padding: 0 20px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #5463e9;
+    text-decoration: none;
+}
+
+.rogo span {
+    color: #EDEDED;
+}
+
+/* 画面全体の幅 */
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* 横並び */
+.flex {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* 共通パーツ */
+.below {
+    background: #EDEDED;
+    padding: 10px;
+    margin: 10px;
+}
+
+.middle img {
+    width: 22%;
+    padding: 10px;
+    margin: 5px;
+}
+
+/* 見出し */
+h2 {
+    text-align: center;
+    font-size: 34px;
+    color: #EDEDED;
+    padding: 50px;
+    margin: 100px 0;
+    background-color: #4B3C39;
+    border-radius: 24px;
+}
+
+/* 画像一覧の配置 */
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* 影 */
+.shadow {
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+/* フッター */
+.footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* スクロールアニメーション */
+.fadeUp {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fadeUp.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 横スクロール */
+.scroll-x {
+    overflow-x: scroll;
+}
+
+/* ページネーション */
+.pageination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.pageination a {
+    text-decoration: none;
+    color: #4B3C39;
+    padding: 10px 20px;
+    border: 1px solid #4B3C39;
+}
+
+.pageination a:hover {
+    background-color: #4B3C39;
+    color: #fff;
+}
+
+/* リスト用 */
+.lsit {
+    border: 3px solid #4B3C39;
+    width: 300px;
+    height: 300px;
+    padding: 30px;
+}

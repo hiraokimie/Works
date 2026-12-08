@@ -1,26 +1,27 @@
+
+<!DOCTYPE html>
 <html lang="ja">
 
-<link rel="stylesheet" href="css/portfolio.css">
-
 <head>
-  <Title>Portfolio</Title>
   <meta charset="utf-8">
-  <style>
-  @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap');
-  </style>
-</head>
+  <title>Portfolio</title>
 
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Shippori+Mincho&display=swap" rel="stylesheet">
+</head>
 
 <body>
 
- <!-- header -->
+  <!-- header -->
   <header>
     <div class="fixed-header flex">
-      <a href="Portfolio.html" class = "rogo">
-        <span>Hirao Kimie</span> Prtfolio  <!-- ロゴ的な -->
+      <a href="Portfolio.html" class="rogo">
+        <span>Hirao Kimie</span> Portfolio
       </a>
       <nav>
-        <ul class ="header_menu flex">
+        <ul class="header_menu flex">
           <li><a href="Portfolio.html">Home</a></li>
           <li><a href="Illustration.html">Illustration</a></li>
           <li><a href="Pixelart.html">Pixel Art</a></li>
@@ -33,27 +34,73 @@
 
   <main>
 
-  <div class="img shadow">
-    <img src="img/tamago.png" alt="Robot">
-    <img src="img/illust_3.png" alt="Angel">
-    <img src="img/illust_05.png" alt="People">
-    <img src="img/illust_07.png" alt="People">
-    <img src="img/illust_08.png" alt="People">
+        <!-- Illustration -->
+    <section class="container fadeUp">
+      <h2>一枚絵</h2>
+      <div class="img shadow fadeUp">
+        <img src="img/Illustration/tamago.png" alt="Robot">
+        <img src="img/Illustration/illust_3.png" alt="Angel">
+        <img src="img/Illustration/illust_05.png" alt="People">
+      </div>
+    </section>
+
+    <!-- Stand -->
+    <section class="container fadeUp">
+      <h2>立ち絵</h2>
+      <div class="img shadow fadeUp">
+        <img src="img/Illustration/Stand_01.png" alt="Stand 01">
+        <img src="img/Illustration/Stand_02.png" alt="Stand 01">
+      </div>
+    </section>
+
+    <!-- Pop -->
+    <section class="container fadeUp">
+      <h2>その他</h2>
+      <div class="img shadow fadeUp">
+        <img src="img/Illustration/Pop_01.png" alt="Pop 01">
+        <img src="img/Illustration/Pop_02.png" alt="Pop 01">
+        <img src="img/Illustration/Pop_03.png" alt="Pop 01">
+      </div>
+    </section>
 
 
-    
-</div>
 
-<!-- Next -->
-<nav class = "pageination">
-  <a class = "prev" href="Portfolio.html">Prev</a>
-  <a class = "page" href="Illustration.html">1</a>
-  <a class = "page" href="Pixelart.html">2</a>
-  <a class = "page" href="Live2d.html">3</a>
-  <a class = "page" href="Monokuro.html">4</a>
-  <a class = "next" href="Pixelart.html">Next</a>
-</nav>
+    <!-- Next -->
+    <nav class="pageination fadeUp">
+      <a class="prev" href="Portfolio.html">Prev</a>
+      <a class="page" href="Illustration.html">1</a>
+      <a class="page" href="Pixelart.html">2</a>
+      <a class="page" href="Live2d.html">3</a>
+      <a class="page" href="Monokuro.html">4</a>
+      <a class="next" href="Pixelart.html">Next</a>
+    </nav>
+
+  </main>
+
+  <footer class="container footer">
+    <p>&copy; 平尾君恵</p>
+  </footer>
+
+  <!-- スクロールアニメーション -->
+  <script>
+    const targets = document.querySelectorAll(".fadeUp");
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        } else {
+          entry.target.classList.remove("show");
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    targets.forEach(target => {
+      observer.observe(target);
+    });
+  </script>
 
 </body>
-
 </html>

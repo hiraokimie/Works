@@ -91,7 +91,7 @@ header {
 /* main */
 
 #hero {
-    background-image: url(../img/tamago.png);
+    background-image: url(../img/Illustration/tamago.png);
     background-position: center;
     background-size: cover;
     height: 400px;
@@ -202,7 +202,7 @@ h4 {
 
 /* introduceイメージ画像 */
 .concept_img {
-    background-image: url(../img/illust_3.png);
+    background-image: url(../img/Illustration/illust_3.png);
     background-position: center;
     background-size: cover;
     height: 400px;
@@ -233,11 +233,11 @@ h4 {
 }
 
 .column_a {
-    background-image: url(../img/tamago.png);
+    background-image: url(../img/Illustration/tamago.png);
 }
 
 .column_b {
-    background-image: url(../img/Dot_05.png);
+    background-image: url(../img/pixel/Dot_05.png);
 }
 
 .column_c {
