@@ -1,58 +1,67 @@
+
+<!DOCTYPE html>
 <html lang="ja">
 
-<link rel="stylesheet" href="css/portfolio.css">
-
 <head>
-  <Title>Portfolio</Title>
   <meta charset="utf-8">
-  <style>
-  @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho&display=swap');
-  </style>
+  <title>Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&family=Shippori+Mincho&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/live2d.css">
 </head>
 
+<body class="page-live2d">
 
-<body>
-
- <!-- header -->
+  <!-- header -->
   <header>
     <div class="fixed-header flex">
-      <a href="Portfolio.html" class = "rogo">
-        <span>Hirao Kimie</span> Prtfolio  <!-- ロゴ的な -->
+      <a href="Portfolio.html" class="rogo">
+        <span>Hirao Kimie</span> Portfolio
       </a>
+
       <nav>
-        <ul class ="header_menu flex">
+        <ul class="header_menu flex">
           <li><a href="Portfolio.html">Home</a></li>
           <li><a href="Illustration.html">Illustration</a></li>
           <li><a href="Pixelart.html">Pixel Art</a></li>
           <li><a href="Live2d.html">Live2D</a></li>
           <li><a href="Monokuro.html">Monokuro</a></li>
-
         </ul>
       </nav>
     </div>
   </header>
 
-  
+  <main>
+    <section class="container">
+      <div class="img shadow">
+        <img src="img/live2d_01.png" alt="Live2D作品1">
+        <img src="img/live2d_02.png" alt="Live2D作品2">
+        <img src="img/Illustration/Pop_01.png" alt="Live2D作品3">
+
+        <video class="movie_video" controls loop autoplay muted>
+          <source src="Video/Nazotoki.mov">
+        </video>
+      </div>
     </section>
-<body>
-  <div class="img shadow">
-    <img src="img/live2d_01.png">
-    <img src="img/live2d_02.png">
-    <img src="img/Pop/Pop_01.png">
 
-</div>
+    <!-- ページネーション -->
+    <nav class="pageination">
+      <a class="prev" href="Pixelart.html">Prev</a>
+      <a class="page" href="Illustration.html">1</a>
+      <a class="page" href="Pixelart.html">2</a>
+      <a class="page" href="Live2d.html">3</a>
+      <a class="page" href="Monokuro.html">4</a>
+      <a class="next" href="Monokuro.html">Next</a>
+    </nav>
+  </main>
 
-<!-- Next -->
-<nav class = "pageination">
-  <a class = "prev" href="Pixelart.html">Prev</a>
-  <a class = "page" href="Illustration.html">1</a>
-  <a class = "page" href="Pixelart.html">2</a>
-  <a class = "page" href="Live2d.html">3</a>
-  <a class = "page" href="Monokuro.html">4</a>
-  <a class = "next" href="Monokuro.html">Next</a>
-</nav>
-
+  <footer class="container footer">
+    <p>&copy; 平尾君恵</p>
+  </footer>
 
 </body>
-
 </html>

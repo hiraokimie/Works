@@ -1,0 +1,18 @@
+
+/* Live2Dページの画像 */
+.page-live2d .img img {
+    width: 350px;
+    height: auto;
+    padding-top: 50px;
+}
+
+/* Live2Dページの動画 */
+.page-live2d .movie_video {
+    width: 100%;
+    max-width: 1920px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: contain;
+    margin-top: 50px;
+    border-radius: 20px;
+}

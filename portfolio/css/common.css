@@ -2,6 +2,7 @@
 /* 全体 */
 body {
     font-family: "Kiwi Maru", serif;
+    background-color: rgb(255, 249, 247);
 }
 
 .kiwi-maru-regular {
@@ -45,7 +46,7 @@ header {
 
 /* メニューにカーソルを当てると色変更 */
 .header_menu li a:hover {
-    color: #5463e9;
+    color: #e5ad45;
     transition: .3s;
 }
 
@@ -54,7 +55,7 @@ header {
     padding: 0 20px;
     font-size: 24px;
     font-weight: 700;
-    color: #5463e9;
+    color: #e5ad45;
     text-decoration: none;
 }
 
