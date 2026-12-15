@@ -48,8 +48,6 @@
 
     <!-- Header -->
 
-<body>
-
 <!-- header -->
 <header>
   <div class="fixed-header flex">
@@ -313,8 +311,7 @@
 
         movingLayers.forEach(layer => {
             const speed = Number(layer.dataset.speed);
-            const moveY = progress * (speed / 0.08) * window.innerHeight * 0.18;
-
+            const moveY = progress * (speed / 0.08) * Math.min(window.innerHeight * 0.12, 100);
             layer.style.transform = `translate3d(0, ${-moveY}px, 0)`;
         });
 
