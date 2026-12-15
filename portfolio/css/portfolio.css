@@ -515,3 +515,7 @@ h4 {
     border-radius: 30px;
     text-align: center;
 }
+
+#hero::before {
+    display: none !important;
+}
