@@ -52,17 +52,16 @@
     z-index: 10;
 }
 
-
-/* スマホ表示 */
 @media screen and (max-width: 768px) {
-
-    /* メインキャラだけ拡大 */
-    .layer_chara img {
-        width: 160%;
-        height: 160%;
-        top: -30%;
-        left: -30%;
-        object-fit: cover;
+    .movie_item.fadeUp {
+        transform: none !important;
+        opacity: 1 !important;
+        transition: none !important;
     }
 
+    .movie_video {
+        filter: none !important;
+        box-shadow: none !important;
+        transform: none !important;
+    }
 }
