@@ -53,17 +53,16 @@
 }
 
 
-/* スマホ */
+/* スマホ表示 */
 @media screen and (max-width: 768px) {
-    #page-background {
-        height: 100dvh;
-    }
 
-    .background_layer img {
+    /* メインキャラだけ拡大 */
+    .layer_chara img {
+        width: 160%;
+        height: 160%;
+        top: -30%;
+        left: -30%;
         object-fit: cover;
     }
 
-    .background_overlay {
-        background: rgba(255, 255, 255, 0.55);
-    }
 }
