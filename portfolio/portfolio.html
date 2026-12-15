@@ -40,15 +40,13 @@
     </div>
 
     <div class="background_layer moving_layer layer_kom03" data-speed="0.08">
-        <img src="img/samune/sam_07_kom03.png">
+        <img src="img/samune/sam_06_kom03.png">
     </div>
 
     <div class="background_overlay"></div>
 </div>
 
     <!-- Header -->
-
-<body>
 
 <!-- header -->
 <header>
@@ -313,8 +311,7 @@
 
         movingLayers.forEach(layer => {
             const speed = Number(layer.dataset.speed);
-            const moveY = progress * (speed / 0.08) * window.innerHeight * 0.18;
-
+            const moveY = progress * (speed / 0.08) * Math.min(window.innerHeight * 0.12, 100);
             layer.style.transform = `translate3d(0, ${-moveY}px, 0)`;
         });
 
