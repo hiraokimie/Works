@@ -14,6 +14,42 @@
 
 <body>
 
+<div id="page-background">
+    <div class="background_layer fixed_layer layer_bg">
+        <img src="img/samune/sam_01_BG.png">
+    </div>
+
+    <div class="background_layer fixed_layer layer_kom01">
+        <img src="img/samune/sam_02_kom01.png">
+    </div>
+
+    <div class="background_layer moving_layer layer_chara" data-speed="0.04">
+        <img src="img/samune/sam_03_chara.png">
+    </div>
+
+    <div class="background_layer fixed_layer layer_kom02">
+        <img src="img/samune/sam_04_kom02.png">
+    </div>
+
+    <div class="background_layer moving_layer layer_hirao" data-speed="0.07">
+        <img src="img/samune/sam_05_hirao.png">
+    </div>
+
+    <div class="background_layer moving_layer layer_kimie" data-speed="0.07">
+        <img src="img/samune/sam_05_kimie.png">
+    </div>
+
+    <div class="background_layer moving_layer layer_kom03" data-speed="0.08">
+        <img src="img/samune/sam_07_kom03.png">
+    </div>
+
+    <div class="background_overlay"></div>
+</div>
+
+    <!-- Header -->
+
+<body>
+
 <!-- header -->
 <header>
   <div class="fixed-header flex">
@@ -258,9 +294,46 @@
   </section>
 </main>
 
+
 <footer class="container footer">
   <p>&copy; 平尾君恵</p>
 </footer>
+
+<script>
+    const movingLayers = document.querySelectorAll(".moving_layer");
+
+    let ticking = false;
+
+    function updateBackground() {
+        const scrollMax = document.documentElement.scrollHeight - window.innerHeight;
+
+        if (scrollMax <= 0) return;
+
+        const progress = window.scrollY / scrollMax;
+
+        movingLayers.forEach(layer => {
+            const speed = Number(layer.dataset.speed);
+            const moveY = progress * (speed / 0.08) * window.innerHeight * 0.18;
+
+            layer.style.transform = `translate3d(0, ${-moveY}px, 0)`;
+        });
+
+        ticking = false;
+    }
+
+    function onScroll() {
+        if (!ticking) {
+            requestAnimationFrame(updateBackground);
+            ticking = true;
+        }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+
+    updateBackground();
+</script>
+
 
 <!-- スクロールアニメーション -->
 <script>
