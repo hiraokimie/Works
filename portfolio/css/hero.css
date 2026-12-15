@@ -1,0 +1,49 @@
+/* ページ全体の背景 */
+#page-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* レイヤー共通 */
+.background_layer {
+    position: absolute;
+    inset: 0;
+}
+
+/* 画像共通 */
+.background_layer img {
+    width: 110%;
+    height: 110%;
+    object-fit: cover;
+    display: block;
+    position: absolute;
+    top: -5%;
+    left: -5%;
+}
+
+/* 固定レイヤー */
+.fixed_layer {
+    transform: none;
+}
+
+/* 移動レイヤー */
+.moving_layer {
+    transition: transform 0.15s ease-out;
+}
+
+/* 重なり順・移動量 */
+.layer_bg     { z-index: 1; }
+.layer_kom01  { z-index: 2; }
+.layer_chara  { z-index: 3; }
+.layer_kom02  { z-index: 4; }
+
+.layer_hirao,
+.layer_kimie  {
+    z-index: 5;
+    --move: 50px;
+}
+
+.layer_kom03  { z-index: 7; }
