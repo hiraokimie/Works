@@ -67,8 +67,7 @@
 .shadow,
 #hero,
 .concept_img,
-.work_img,
-.movie_video {
+.work_img {
     filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
 }
 
@@ -419,6 +418,7 @@ h4 {
     border-radius: 30px;
     display: block;
     flex-shrink: 0;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
 }
 
 .video_text {
